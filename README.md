@@ -4,7 +4,7 @@
 
 An underwater landing page that uses a full-screen ocean scene to frame navigation and a single invitation to explore.
 
-[![City of Atlantis homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/deep-sea.jpg)](https://keoramets.github.io/deep-sea/)
+[![City of Atlantis homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/main/docs/previews/deep-sea.jpg)](https://keoramets.github.io/deep-sea/)
 
 ## Try it
 
